@@ -1,36 +1,36 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ecommerce3d
 
-## Getting Started
+Projeto de e-commerce com experiência 3D, em desenvolvimento.
 
-First, run the development server:
+> **Status:** em desenvolvimento. O projeto ainda não possui deploy publicado.
+
+## Sobre o projeto
+
+O ecommerce3d é um projeto de e-commerce que explora a apresentação de produtos em 3D, unindo a experiência de compra online à visualização tridimensional.
+
+## Tecnologias
+
+- Next.js
+- TypeScript
+- Drizzle
+- Docker
+
+## Como executar localmente
 
 ```bash
+git clone https://github.com/GomesB07/ecommerce3d.git
+cd ecommerce3d
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Depois, abra [http://localhost:3000](http://localhost:3000) no navegador.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+O projeto usa Docker e Drizzle na sua estrutura de desenvolvimento; a configuração está nos arquivos `docker-compose.yml` e `drizzle.config.ts` deste repositório.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Autor
 
-## Learn More
+**Bruno Luis** — estudante de Análise e Desenvolvimento de Sistemas (ADS) na UNINOVE, em Mauá.
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- GitHub: [@GomesB07](https://github.com/GomesB07)
+- LinkedIn: [brunoluis07](https://www.linkedin.com/in/brunoluis07)
